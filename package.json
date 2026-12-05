@@ -1,0 +1,23 @@
+{
+  "name": "rw-qa",
+  "version": "1.0.0",
+  "description": "Black-box acceptance and performance tests for the Realworld reading-list feature",
+  "scripts": {
+    "test": "jest --passWithNoTests --forceExit --detectOpenHandles"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": [
+      "<rootDir>/acceptance/**/*.test.js",
+      "<rootDir>/performance/**/*.test.js"
+    ],
+    "verbose": true,
+    "silent": false,
+    "bail": false
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "axios": "^1.6.0",
+    "jest": "^29.7.0"
+  }
+}
